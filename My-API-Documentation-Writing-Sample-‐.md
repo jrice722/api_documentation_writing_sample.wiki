@@ -24,3 +24,27 @@ What can you do using the Stripe API?
 
 As a developer using the Stripe API, you can:
 - Check the balance on a credit card
+-...
+
+### Balance
+you can use the balance request to find the amount available on a credit card...
+
+`GET` operation is only possible for this request!
+Endpoint for this operation:
+
+`{{baseUrl}}/v1/balance`
+
+Responses will return standard code
+
+Response code '200: OK
+`{`
+    `"error": {`
+        `"message": "Invalid API Key provided: <BearerT*ken>",`
+        `"type": "invalid_request_error"`
+    `}`
+`}`
+
+
+####Parameters:
+
+`Parameter1`- this is when you should use it; type; optional/mandatory; do we have prefixed values; enter an example...
